@@ -18,11 +18,11 @@ fun NavGraph(navController: NavHostController){
     ) {
         composable("splash") {
 
-            SplashScreen()
+            SplashScreen(navController)
         }
 
         composable("login") {
-            LoginScreen()
+            LoginScreen(navController)
 
         }
 
